@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mid Page</title>
+  <link href="./node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+      <nav class="navbar navbar-expand-md navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#navbarContent" aria-controls="navbarContent"
+                  aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav me-auto mb-2 mb-md-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <button class="nav-link dropdown-toggle" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                  Menu
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search"
+                     aria-label="Search">
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="row m-3">
+      <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1600&q=80"
+           class="img-fluid" alt="Lion">
+    </div>
+
+    <div class="row">
+      <div class="col-3">
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">An item</li>
+          <li class="list-group-item">A second item</li>
+          <li class="list-group-item">A third item</li>
+          <li class="list-group-item">A fourth item</li>
+          <li class="list-group-item">And a fifth one</li>
+        </ul>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">An item</li>
+          <li class="list-group-item">A second item</li>
+          <li class="list-group-item">A third item</li>
+          <li class="list-group-item">A fourth item</li>
+          <li class="list-group-item">And a fifth one</li>
+        </ul>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">An item</li>
+          <li class="list-group-item">A second item</li>
+          <li class="list-group-item">A third item</li>
+          <li class="list-group-item">A fourth item</li>
+          <li class="list-group-item">And a fifth one</li>
+        </ul>
+      </div>
+
+      <div class="col-9">
+        <div id="carouselStacked" class="carousel slide">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <h5 class="mb-0">Top controls</h5>
+            <div>
+              <button class="btn btn-sm btn-outline-secondary" type="button"
+                      data-bs-target="#carouselStacked" data-bs-slide="prev">
+                <span aria-hidden="true">&laquo;</span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="btn btn-sm btn-outline-secondary" type="button"
+                      data-bs-target="#carouselStacked" data-bs-slide="next">
+                <span aria-hidden="true">&raquo;</span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+          <div class="carousel-inner rounded-3">
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1200&q=80"
+                   class="d-block w-100" alt="Cat">
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=1200&q=80"
+                   class="d-block w-100" alt="Cat">
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1200&q=80"
+                   class="d-block w-100" alt="Cat">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-5 g-3 mt-3">
+      <div class="col">
+        <section class="card h-100">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=80"
+               class="card-img-top" alt="Cat">
+          <div class="card-body">
+            <h4 class="card-title">Cat life</h4>
+            <p class="card-text">Most domestic cats live around 12 to 17 years. Indoor cats often reach 15 to 20 years or more.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="card h-100">
+          <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=600&q=80"
+               class="card-img-top" alt="Cat">
+          <div class="card-body">
+            <h4 class="card-title">Cat life</h4>
+            <p class="card-text">Cats go through kitten, adult, and senior life stages as they grow.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="card h-100">
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=80"
+               class="card-img-top" alt="Cat">
+          <div class="card-body">
+            <h4 class="card-title">Cat life</h4>
+            <p class="card-text">Regular care, healthy food, and veterinary visits help cats live longer.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="card h-100">
+          <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=600&q=80"
+               class="card-img-top" alt="Cat">
+          <div class="card-body">
+            <h4 class="card-title">Cat life</h4>
+            <p class="card-text">Play and enrichment keep cats active, curious, and engaged.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
